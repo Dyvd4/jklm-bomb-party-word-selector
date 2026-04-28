@@ -9,7 +9,7 @@
   "permissions": ["storage", "tabs"],
   "content_scripts": [
     {
-      "matches": ["https://*.jklm.fun/*", "http://localhost:5173/"],
+      "matches": ["https://*.jklm.fun/*"],
       "js": ["content.js"],
       "all_frames": true
     }
