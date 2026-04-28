@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "jklm BombParty word selector",
+  "version": "1.0",
+  "description": "Easily find & select words matching the current syllable in the jklm BombParty game",
+  "action": {
+    "default_popup": "src/popup/index.html"
+  },
+  "permissions": ["storage", "tabs"],
+  "content_scripts": [
+    {
+      "matches": ["https://*.jklm.fun/*", "http://localhost:5173/"],
+      "js": ["content.js"],
+      "all_frames": true
+    }
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "icons": {
+    "16": "icon_16x16.png",
+    "32": "icon_32x32.png",
+    "48": "icon_48x48.png",
+    "128": "icon_128x128.png"
+  }
+}
